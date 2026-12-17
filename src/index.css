@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap');
+
+@import "tailwindcss";
+
+:root {  
+  --primary: #ff6b35;   
+  --secondary: #42241e; 
+  --success: #22C55E;   
+  --danger: #EF4444;    
+  --warning: #F59E0B;   
+  --info: #0EA5E9;      
+  --light: #F3F4F6;     
+  --dark: #111827;  
+  --button: #ff6b35;
+  --bg: #fcefdf;
+  --glass: rgba(255, 255, 255, 0.65);
+  --shadow: 0 6px 20px rgba(23, 23, 23, 0.08);
+  --radius: 12px;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+button{
+  cursor: pointer;
+}
+
+body {
+  font-family: 'Ubuntu', sans-serif;
+  background-color: #fcefdf;
+  min-height: 100vh;
+  position: relative;
+}
+
+button {
+  cursor: pointer;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
